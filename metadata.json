@@ -1,0 +1,8 @@
+{
+  "name": "Remix Ket Ku Diɛt Jöt",
+  "description": "Offline-first Dinka Seventh-day Adventist Gospel Songs library and media player by Emma Studio, featuring 179 sacred songs with Dinka Unicode lyrics, playlists, and studio administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
